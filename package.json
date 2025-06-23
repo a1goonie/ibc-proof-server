@@ -21,7 +21,7 @@
     "hex64": "^0.4.0",
     "int64-buffer": "^1.0.1",
     "protobufjs": "^6.10.2",
-    "ws": "^8.8.0"
+    "ws": "^8.17.1"
   },
   "optionalDependencies": {
     "bufferutil": "^4.0.6",
